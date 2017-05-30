@@ -1,5 +1,8 @@
 Welcome to the miniddb wiki! This is a place for me to journal my thought process:
 
+### 30/06/2017
+I don't like the way I'm currently passing the poll class into the listen socket class, I think it violates encapsulation. Designing isn't straightforward.
+
 ### 29/06/2017
 I'm going to enhance the server with poll over select (because select is an antique) and epoll (because there's more code overhead with epoll, and I'm lazy). [blog](https://www.ulduzsoft.com/2014/01/select-poll-epoll-practical-difference-for-system-architects/)
 
