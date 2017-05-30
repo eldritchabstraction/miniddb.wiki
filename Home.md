@@ -1,6 +1,8 @@
 Welcome to the miniddb wiki! This is a place for me to journal my thought process:
 
-29/06/2017:
+### 29/06/2017
+I'm going to enhance the server with poll over select (because select is an antique) and epoll (because there's more code overhead with epoll, and I'm lazy).
+
 The prototype tcp server is done.
 Q: Why do we declare ```sockaddr_in``` and then cast to ```sockaddr``` all over the place?
 A: ```bind``` and ```accept``` can operate on all kinds of sockets where ```sockaddr_in``` is just the internet kind. [stackoverflow](https://stackoverflow.com/questions/21099041/why-do-we-cast-sockaddr-in-to-sockaddr-when-calling-bind)
