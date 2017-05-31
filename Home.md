@@ -1,6 +1,8 @@
 Welcome to the miniddb wiki! This is a place for me to journal my thought process:
 
 ### 30/06/2017
+Using libev greatly simplifies the implementation as opposed to prettifying poll myself. This will remain a challenge for me in the future. It might end up looking like libev.
+***
 I don't like the way I'm currently passing the poll class into the listen socket class, I think it violates encapsulation. Designing isn't straightforward.
 
 ### 29/06/2017
